@@ -1,5 +1,6 @@
 from .dgr import DGR
+from .create_dgr_file import Prepare_DGR
 
-version = "0.1.0"
+__version__ = "0.2.0"
 
-all = ["DGR"]
+__all__ = ["DGR", "Prepare_DGR"]

@@ -1,0 +1,2 @@
+solar-plant-dgr==0.1.0
+openpyxl==3.1.5

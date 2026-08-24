@@ -4,42 +4,50 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "solar-plant-dgr"
-version = "0.1.0"
-description = "A Python library for Solar Plant Daily Generation Report (DGR) calculations and performance analysis."
+version = "0.2.0"
+description = "A Python library for Solar Plant Daily Generation Report (DGR) calculations, solar plant performance analysis, and Excel DGR report preparation."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { file = "LICENSE" }
 
 authors = [
-    { name = "Harshit Chouhan" }
+{ name = "Harshit Chouhan" }
 ]
 
 keywords = [
-    "solar",
-    "solar-energy",
-    "solar-plant",
-    "solar-power",
-    "solar-power-plant",
-    "dgr",
-    "daily-generation-report",
-    "cuf",
-    "performance-ratio",
-    "specific-yield",
-    "renewable-energy"
+"solar",
+"solar-energy",
+"solar-plant",
+"solar-power",
+"solar-power-plant",
+"dgr",
+"daily-generation-report",
+"cuf",
+"performance-ratio",
+"specific-yield",
+"renewable-energy",
+"solar-analytics",
+"scada",
+"openpyxl",
+"excel"
 ]
 
 classifiers = [
-    "Development Status :: 3 - Alpha",
-    "Intended Audience :: Developers",
-    "Intended Audience :: Science/Research",
-    "Intended Audience :: Education",
-    "License :: OSI Approved :: MIT License",
-    "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
-    "Programming Language :: Python :: 3.11",
-    "Programming Language :: Python :: 3.12",
-    "Topic :: Scientific/Engineering",
-    "Topic :: Scientific/Engineering :: Information Analysis"
+"Development Status :: 3 - Alpha",
+"Intended Audience :: Developers",
+"Intended Audience :: Science/Research",
+"Intended Audience :: Education",
+"License :: OSI Approved :: MIT License",
+"Programming Language :: Python :: 3",
+"Programming Language :: Python :: 3.10",
+"Programming Language :: Python :: 3.11",
+"Programming Language :: Python :: 3.12",
+"Topic :: Scientific/Engineering",
+"Topic :: Scientific/Engineering :: Information Analysis"
+]
+
+dependencies = [
+"openpyxl>=3.1"
 ]
 
 [project.urls]
