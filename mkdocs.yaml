@@ -1,0 +1,31 @@
+site_name: Solar Plant DGR
+site_description: Python package for preparing Daily Generation Report (DGR) files for solar power plants
+site_author: Harshit Chouhan
+
+site_url: !ENV READTHEDOCS_CANONICAL_URL
+
+repo_name: harshitchouhan2/Solar-Plant-DGR
+repo_url: https://github.com/harshitchouhan2/Solar-Plant-DGR
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+    - search.share
+    - content.code.copy
+
+nav:
+  - Home: index.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.tabbed
+
+plugins:
+  - search
