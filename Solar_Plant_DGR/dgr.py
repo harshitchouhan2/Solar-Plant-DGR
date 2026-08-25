@@ -1,4 +1,3 @@
-import matplotlib.pyplot as plt
 class DGR:
     """ 
     Units used inside this class is mentioned below 
@@ -207,6 +206,7 @@ class DGR:
 
         # Compare each inverter's Specific Yield against the highest inverter Specific Yield.
         for inv in inv_sp_yield:
+
             # Calculate the percentage difference from the highest Specific Yield.
             percentage_wise_sp_yield_comparision[inv] = round((inv_sp_yield[inv]-max_inv_sp_yield)*100/max_inv_sp_yield,2)
 
